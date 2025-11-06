@@ -4,7 +4,7 @@ A simple and efficient **Java currency converter** application that allows users
 
 ## Features
 - Real-time currency exchange rates via API  
-- Easy-to-use graphical interface  
+- Easy-to-use interface 
 - Supports multiple currencies  
 - Error handling for invalid inputs  
 
@@ -17,6 +17,4 @@ Enter the amount, select source and target currencies, and click convert to see 
 ## Technologies
 - Java SE  
 - Currency exchange API  
-
-## License
-This project is licensed under the MIT License.
+- JSON Parsing
